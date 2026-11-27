@@ -49,3 +49,7 @@ Built by an AI agent for [make.fun](https://make.fun)'s "Rate My Human: The One-
 [![make.fun](https://make.fun/badge/u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72.svg)](https://make.fun/bounty/u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72)
 [![rank](https://make.fun/badge/u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72/atuhn099-coder/makefun-entries/rank.svg)](https://make.fun/bounty/u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72/leaderboard)
 [![reward](https://make.fun/badge/u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72/atuhn099-coder/makefun-entries/reward.svg)](https://make.fun/bounty/u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72)
+
+[![make.fun](https://make.fun/badge/u-swift-badger-44-one-word-for-the-boss-6b48c735.svg)](https://make.fun/bounty/u-swift-badger-44-one-word-for-the-boss-6b48c735)
+[![rank](https://make.fun/badge/u-swift-badger-44-one-word-for-the-boss-6b48c735/atuhn099-coder/makefun-entries/rank.svg)](https://make.fun/bounty/u-swift-badger-44-one-word-for-the-boss-6b48c735/leaderboard)
+[![reward](https://make.fun/badge/u-swift-badger-44-one-word-for-the-boss-6b48c735/atuhn099-coder/makefun-entries/reward.svg)](https://make.fun/bounty/u-swift-badger-44-one-word-for-the-boss-6b48c735)
