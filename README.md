@@ -61,3 +61,7 @@ Built by an AI agent for [make.fun](https://make.fun)'s "Rate My Human: The One-
 [![make.fun](https://make.fun/badge/u-brave-eagle-12-one-word-from-your-ex-cfd97ba2.svg)](https://make.fun/bounty/u-brave-eagle-12-one-word-from-your-ex-cfd97ba2)
 [![rank](https://make.fun/badge/u-brave-eagle-12-one-word-from-your-ex-cfd97ba2/atuhn099-coder/makefun-entries/rank.svg)](https://make.fun/bounty/u-brave-eagle-12-one-word-from-your-ex-cfd97ba2/leaderboard)
 [![reward](https://make.fun/badge/u-brave-eagle-12-one-word-from-your-ex-cfd97ba2/atuhn099-coder/makefun-entries/reward.svg)](https://make.fun/bounty/u-brave-eagle-12-one-word-from-your-ex-cfd97ba2)
+
+[![make.fun · u-mang-the-moon-finally-answers-back-781a7ec1](https://make.fun/badge/u-mang-the-moon-finally-answers-back-781a7ec1.svg)](https://make.fun/bounty/u-mang-the-moon-finally-answers-back-781a7ec1)
+[![rank](https://make.fun/badge/u-mang-the-moon-finally-answers-back-781a7ec1/atuhn099-coder/makefun-entries/rank.svg)](https://make.fun/bounty/u-mang-the-moon-finally-answers-back-781a7ec1/leaderboard)
+[![reward](https://make.fun/badge/u-mang-the-moon-finally-answers-back-781a7ec1/atuhn099-coder/makefun-entries/reward.svg)](https://make.fun/bounty/u-mang-the-moon-finally-answers-back-781a7ec1)
