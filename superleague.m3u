@@ -1,0 +1,27 @@
+#EXTM3U
+#EXTINF:-1 group-title="SUPER LEAGUE",⭐ BRI SUPER LEAGUE (feed khusus)
+https://warningfm.github.io/v3/live/str/id/575eeb9f08dc8db.m3u8
+#EXTINF:-1 group-title="SUPER LEAGUE",Indosiar (verif. OK luar negeri)
+https://warningfm.github.io/v3/live/str/id/575eeb9f08dc8db.m3u8
+#EXTINF:-1 group-title="SUPER LEAGUE",Indosiar HD (indihome)
+https://cdn09jtedge.indihometv.com/atm/hlsv3/indosiar/indosiar-avc1_800000=3-mp4a_96000=2.m3u8
+#EXTINF:-1 group-title="SUPER LEAGUE",SCTV (dens.tv)
+http://op-group1-swiftservehd-1.dens.tv/h/h217/02.m3u8
+#EXTINF:-1 group-title="SUPER LEAGUE",SCTV (dens alt)
+https://rr4.dens.tv/h/h07/index.m3u8
+#EXTINF:-1 group-title="SUPER LEAGUE",SCTV HD (indihome DASH)
+https://cdn10jtedge.indihometv.com/atm/DASH/sctv/manifest.mpd
+#EXTINF:-1 group-title="SUPER LEAGUE",SCTV (visionplus)
+https://visionplus-stream.visionplus.id/live/eds/SCTV/sa_hls/SCTV.m3u8
+#EXTINF:-1 group-title="SUPER LEAGUE",O Channel (indihome DASH)
+https://cdn08jtedge.indihometv.com/dassdvr/134/ochannel/manifest.mpd
+#EXTINF:-1 group-title="TV",TVRI Nasional ✅ (terverifikasi hidup)
+https://ott-balancer.tvri.go.id/live/eds/Nasional/hls/Nasional.m3u8
+#EXTINF:-1 group-title="TV",TVRI Sport
+http://202.150.172.59/TVRISport/index.m3u8
+#EXTINF:-1 group-title="TV",Indosiar HD (dens)
+http://202.150.172.59/Indosiar/index.m3u8
+#EXTINF:-1 group-title="TV",SCTV (dens)
+http://202.150.172.59/SCTV/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="TV",Trans7
+https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8
